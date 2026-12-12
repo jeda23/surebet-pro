@@ -1,0 +1,16 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+ width="512" height="512" viewBox="0 0 512 512">
+ <rect width="512" height="512" rx="110" fill="#0b1220"/>
+ <rect x="45" y="45" width="422" height="422"
+ rx="85" fill="#172337"/>
+ <path d="M130 345 L220 255 L285 310 L390 170"
+ fill="none" stroke="#19d98b" stroke-width="28"
+ stroke-linecap="round" stroke-linejoin="round"/>
+ <path d="M330 170 H390 V230"
+ fill="none" stroke="#19d98b" stroke-width="28"
+ stroke-linecap="round" stroke-linejoin="round"/>
+ <text x="256" y="420" font-size="65"
+ font-family="Arial" font-weight="bold"
+ fill="#ffffff" text-anchor="middle">SUREBET</text>
+</svg>
